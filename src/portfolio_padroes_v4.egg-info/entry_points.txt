@@ -1,0 +1,2 @@
+[console_scripts]
+portfolio-padroes-v4 = portfolio_padroes_v4.main:run

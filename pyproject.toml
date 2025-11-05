@@ -1,0 +1,10 @@
+[project]
+name = "portfolio-padroes-v4"
+version = "0.1.0"
+description = "Projeto de portfólio com padrões de projeto"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["customtkinter"]
+
+[project.scripts]
+portfolio-padroes-v4 = "portfolio_padroes_v4.main:run"
